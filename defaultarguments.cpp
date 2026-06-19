@@ -1,0 +1,12 @@
+#include<iostream>
+using namespace std;
+void print(int arr[],int n=4,int start=3){
+    for(int i=start;i<n;i++){
+        cout<<arr[i]<<endl;
+    }
+}
+int main(){
+    int arr[5]={1,4,6,8,9};
+    int size=5;
+   print(arr,size);
+}
